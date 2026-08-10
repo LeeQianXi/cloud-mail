@@ -12,18 +12,6 @@ export function oauthGoogleLogin(code, redirectUri) {
     return http.post('/oauth/google/login',{code, redirectUri})
 }
 
-export function oauthGithubLogin(code) {
-    return http.post('/oauth/github/login',{code})
-}
-
-export function oauthGitlabLogin(code) {
-    return http.post('/oauth/gitlab/login',{code})
-}
-
-export function oauthGoogleLogin(code) {
-    return http.post('/oauth/google/login',{code})
-}
-
 export function oauthBindUser(form) {
     return http.put('/oauth/bindUser', form)
 }
