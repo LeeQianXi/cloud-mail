@@ -43,10 +43,6 @@ domain = ["nilarea.cn","ptcrys.net"]				#邮件域名可可配置多个 示例: 
 admin = "admin@nilarea.cn"				#管理员的邮箱	示例: admin@example.com
 jwt_secret = "atxQcEsbSb2XfXfP"			#jwt令牌的密钥,随便填一串字符串
 project_link = false
-#linuxdo_switch = ""		#LinuxDo OAuth 开关
-github_switch = "true"			#GitHub OAuth 开关
-#gitlab_switch = ""			#GitLab OAuth 开关
-#google_switch = ""			#Google OAuth 开关
 
 [build]
 command = "pnpm --prefix ../mail-vue install && pnpm --prefix ../mail-vue run build"
